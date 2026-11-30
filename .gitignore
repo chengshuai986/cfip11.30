@@ -5,3 +5,4 @@ __pycache__/
 .venv/
 run.log
 config.json
+main.py
